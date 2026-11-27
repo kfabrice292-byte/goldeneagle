@@ -1,0 +1,120 @@
+/* ==========================================================================
+   ADVANCED INDUSTRIAL & LUXURY TECH STYLING (Inspired by posts.design)
+   ========================================================================== */
+
+/* Status pill indicator */
+.status-pill-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(191, 161, 95, 0.12);
+    border: 1px solid rgba(191, 161, 95, 0.35);
+    color: #bfa15f;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    margin-bottom: 1.25rem;
+}
+.status-pill-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #10b981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+    animation: statusPulse 2s infinite ease-in-out;
+}
+@keyframes statusPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.85); }
+}
+
+/* Slogan Banner Upgrade */
+.slogan-highlight-banner {
+    position: relative;
+    background: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
+    padding: 4rem 1.5rem;
+    border-top: 2px solid rgba(191, 161, 95, 0.5);
+    border-bottom: 2px solid rgba(191, 161, 95, 0.5);
+    overflow: hidden;
+}
+.slogan-highlight-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(191, 161, 95, 0.04) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(191, 161, 95, 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+}
+.slogan-main-text {
+    background: linear-gradient(135deg, #ffffff 40%, #e2d3af 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 2px 20px rgba(191, 161, 95, 0.2);
+}
+
+/* Realisations Cards Upgrade */
+.realisation-card {
+    border: 1px solid #e2e8f0;
+    border-top: 3px solid #bfa15f;
+    box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+}
+.realisation-card:hover {
+    box-shadow: 0 20px 35px -8px rgba(0, 0, 0, 0.14);
+    border-color: #cbd5e1;
+    border-top-color: #d4af37;
+}
+.realisation-img-wrap {
+    height: 230px;
+}
+.realisation-badge {
+    background: rgba(15, 23, 42, 0.88);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(191, 161, 95, 0.4);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+.realisation-results {
+    background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+    border-left: 3px solid #10b981;
+    box-shadow: inset 0 1px 2px rgba(16, 185, 129, 0.05);
+}
+
+/* Facilities Cards Upgrade */
+.facility-card {
+    border-radius: 10px;
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.facility-card:hover {
+    border-color: #bfa15f;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+.facility-img-wrap {
+    height: 200px;
+}
+.facility-caption {
+    background: #0f172a;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Service Dual-Level Polish */
+.service-level-block {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+.service-level-general.dark-variant {
+    background: rgba(191, 161, 95, 0.08);
+    border-left: 3px solid #bfa15f;
+}
+.service-level-specs.dark-variant {
+    background: rgba(15, 23, 42, 0.5);
+    border-left: 3px solid #475569;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-left-width: 3px;
+    border-left-color: #94a3b8;
+}
