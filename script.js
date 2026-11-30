@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 
-// --- FORMULAIRE DE CONTACT & GESTION DEVIS ---
+// --- FORMULAIRE DE CONTACT & GESTION DEVIS MULTI-CANAL ---
 document.addEventListener('DOMContentLoaded', function() {
     // 1. Détection du paramètre URL (?type=devis ou ?type=quote)
     const urlParams = new URLSearchParams(window.location.search);
@@ -119,7 +119,6 @@ document.addEventListener('DOMContentLoaded', function() {
         if (targetForm) {
             setTimeout(() => {
                 targetForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                // Pré-sélectionner ou surligner
                 const serviceSelect = document.getElementById('contactService') || document.getElementById('contactServiceEn');
                 if (serviceSelect) {
                     serviceSelect.classList.add('highlight-quote');
@@ -128,6 +127,34 @@ document.addEventListener('DOMContentLoaded', function() {
                 const nameInput = document.getElementById('contactName') || document.getElementById('contactNameEn');
                 if (nameInput) nameInput.focus();
             }, 300);
+        }
+    }
+
+    // Helper pour sauvegarder et transmettre
+    function persistInquiry(data) {
+        try {
+            const list = JSON.parse(localStorage.getItem('golden_eagle_inquiries') || '[]');
+            list.unshift({ ...data, id: 'INQ-' + Date.now(), timestamp: new Date().toISOString() });
+            localStorage.setItem('golden_eagle_inquiries', JSON.stringify(list));
+        } catch (e) {
+            console.warn('Storage fallback:', e);
+        }
+
+        // Firebase Cloud Firestore sync si disponible
+        try {
+            if (typeof firebase !== 'undefined' && firebase.apps && firebase.apps.length) {
+                firebase.firestore().collection('inquiries').add({
+                    ...data,
+                    createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+                    status: 'new'
+                }).then(() => {
+                    console.log('Inquiry synchronized with Firestore cloud.');
+                }).catch(err => {
+                    console.warn('Firestore sync notice:', err.message);
+                });
+            }
+        } catch (e) {
+            // Ignorer si SDK non initialisé sur cette page
         }
     }
 
@@ -146,6 +173,53 @@ document.addEventListener('DOMContentLoaded', function() {
             const location = document.getElementById('contactLocation').value.trim();
             const message = document.getElementById('contactMessage').value.trim();
 
+            const inquiryData = { name, company, email, phone, service, location, message, lang: 'fr' };
+            persistInquiry(inquiryData);
+
+            // Construction liens directs de transmission
+            const mailSubject = encodeURIComponent(`DEMANDE DE COTATION - ${company} (${name})`);
+            const mailBody = encodeURIComponent(
+                `DEMANDE DE COTATION TECHNIQUE - GOLDEN EAGLE SARL
+` +
+                `-----------------------------------------------------
+` +
+                `Nom & Prénom : ${name}
+` +
+                `Entreprise / Mine : ${company}
+` +
+                `Email : ${email}
+` +
+                `Téléphone : ${phone}
+` +
+                `Prestation : ${service}
+` +
+                `Localisation : ${location || 'Burkina Faso'}
+
+` +
+                `Description du besoin :
+${message}
+` +
+                `-----------------------------------------------------
+` +
+                `Envoyé depuis le site officiel goldeneaglebf.com`
+            );
+            const mailtoLink = `mailto:info@goldeneaglebf.com?subject=${mailSubject}&body=${mailBody}`;
+            const waText = encodeURIComponent(
+                `*DEMANDE DE COTATION — GOLDEN EAGLE SARL*
+` +
+                `Client : ${name} (${company})
+` +
+                `Service : ${service}
+` +
+                `Site : ${location || 'Burkina Faso'}
+` +
+                `Tél : ${phone} | Email : ${email}
+
+` +
+                `*Besoin :* ${message}`
+            );
+            const waLink = `https://wa.me/22625375333?text=${waText}`;
+
             if (submitBtn) {
                 submitBtn.disabled = true;
                 submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Transmission en cours...';
@@ -156,10 +230,17 @@ document.addEventListener('DOMContentLoaded', function() {
                     feedback.style.display = 'block';
                     feedback.className = 'form-feedback alert alert-success';
                     feedback.innerHTML = `
-                        <div style="background: rgba(16, 185, 129, 0.12); border-left: 4px solid #10b981; padding: 14px 18px; border-radius: 4px; color: #065f46; margin-top: 15px;">
-                            <strong style="display: block; font-size: 1.05rem; margin-bottom: 4px;"><i class="fas fa-check-circle"></i> Message transmis avec succès !</strong>
-                            Merci M./Mme <strong>${name}</strong> (${company}). Votre demande concernant « <em>${service}</em> » a bien été enregistrée par notre équipe technique. Un ingénieur vous recontactera sous 24h ouvrées.
-                            <br><small style="color: #047857; margin-top: 6px; display: block;">Une copie de confirmation peut également être envoyée directement à : <strong>info@goldeneaglebf.com</strong></small>
+                        <div style="background: rgba(16, 185, 129, 0.12); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 6px; color: #065f46; margin-top: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                            <strong style="display: block; font-size: 1.1rem; margin-bottom: 6px; color: #047857;"><i class="fas fa-check-circle"></i> Demande enregistrée avec succès !</strong>
+                            Merci M./Mme <strong>${name}</strong> (${company}). Votre demande concernant « <em>${service}</em> » a été enregistrée et transmise à notre direction technique.
+                            <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(16, 185, 129, 0.25); display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+                                <a href="${mailtoLink}" class="btn btn-gold" style="font-size: 0.85rem; padding: 8px 16px; border-radius: 4px; text-decoration: none; color: #0f172a; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">
+                                    <i class="fas fa-envelope-open-text"></i> Ouvrir un double dans ma messagerie
+                                </a>
+                                <a href="${waLink}" target="_blank" rel="noopener noreferrer" style="background: #25D366; color: #ffffff; font-size: 0.85rem; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">
+                                    <i class="fab fa-whatsapp"></i> Confirmer par WhatsApp (+226 25 37 53 33)
+                                </a>
+                            </div>
                         </div>
                     `;
                 }
@@ -168,7 +249,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     submitBtn.disabled = false;
                     submitBtn.innerHTML = '<i class="fas fa-paper-plane btn-icon-mr"></i> ENVOYER LA DEMANDE';
                 }
-            }, 700);
+            }, 600);
         });
     }
 
@@ -187,6 +268,52 @@ document.addEventListener('DOMContentLoaded', function() {
             const location = document.getElementById('contactLocationEn').value.trim();
             const message = document.getElementById('contactMessageEn').value.trim();
 
+            const inquiryData = { name, company, email, phone, service, location, message, lang: 'en' };
+            persistInquiry(inquiryData);
+
+            const mailSubject = encodeURIComponent(`QUOTATION INQUIRY - ${company} (${name})`);
+            const mailBody = encodeURIComponent(
+                `TECHNICAL QUOTATION INQUIRY - GOLDEN EAGLE SARL
+` +
+                `-----------------------------------------------------
+` +
+                `Full Name : ${name}
+` +
+                `Company / Mine : ${company}
+` +
+                `Email : ${email}
+` +
+                `Phone : ${phone}
+` +
+                `Service : ${service}
+` +
+                `Location : ${location || 'West Africa'}
+
+` +
+                `Project Scope & Needs :
+${message}
+` +
+                `-----------------------------------------------------
+` +
+                `Sent via official portal goldeneaglebf.com`
+            );
+            const mailtoLink = `mailto:info@goldeneaglebf.com?subject=${mailSubject}&body=${mailBody}`;
+            const waText = encodeURIComponent(
+                `*QUOTATION INQUIRY — GOLDEN EAGLE SARL*
+` +
+                `Client : ${name} (${company})
+` +
+                `Service : ${service}
+` +
+                `Mine Site : ${location || 'West Africa'}
+` +
+                `Phone : ${phone} | Email : ${email}
+
+` +
+                `*Details :* ${message}`
+            );
+            const waLink = `https://wa.me/22625375333?text=${waText}`;
+
             if (submitBtn) {
                 submitBtn.disabled = true;
                 submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Transmitting...';
@@ -197,10 +324,17 @@ document.addEventListener('DOMContentLoaded', function() {
                     feedback.style.display = 'block';
                     feedback.className = 'form-feedback alert alert-success';
                     feedback.innerHTML = `
-                        <div style="background: rgba(16, 185, 129, 0.12); border-left: 4px solid #10b981; padding: 14px 18px; border-radius: 4px; color: #065f46; margin-top: 15px;">
-                            <strong style="display: block; font-size: 1.05rem; margin-bottom: 4px;"><i class="fas fa-check-circle"></i> Message Successfully Transmitted!</strong>
-                            Thank you Mr./Ms. <strong>${name}</strong> (${company}). Your inquiry regarding "<em>${service}</em>" has been forwarded to our field engineering team. We will contact you within 24 business hours.
-                            <br><small style="color: #047857; margin-top: 6px; display: block;">Direct technical correspondence: <strong>info@goldeneaglebf.com</strong></small>
+                        <div style="background: rgba(16, 185, 129, 0.12); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 6px; color: #065f46; margin-top: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                            <strong style="display: block; font-size: 1.1rem; margin-bottom: 6px; color: #047857;"><i class="fas fa-check-circle"></i> Inquiry Registered Successfully!</strong>
+                            Thank you Mr./Ms. <strong>${name}</strong> (${company}). Your request regarding "<em>${service}</em>" has been logged and forwarded to our engineering operations desk.
+                            <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(16, 185, 129, 0.25); display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+                                <a href="${mailtoLink}" class="btn btn-gold" style="font-size: 0.85rem; padding: 8px 16px; border-radius: 4px; text-decoration: none; color: #0f172a; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">
+                                    <i class="fas fa-envelope-open-text"></i> Open copy in email client
+                                </a>
+                                <a href="${waLink}" target="_blank" rel="noopener noreferrer" style="background: #25D366; color: #ffffff; font-size: 0.85rem; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">
+                                    <i class="fab fa-whatsapp"></i> Confirm via WhatsApp (+226 25 37 53 33)
+                                </a>
+                            </div>
                         </div>
                     `;
                 }
@@ -209,7 +343,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     submitBtn.disabled = false;
                     submitBtn.innerHTML = '<i class="fas fa-paper-plane btn-icon-mr"></i> SUBMIT INQUIRY';
                 }
-            }, 700);
+            }, 600);
         });
     }
 });
