@@ -122,614 +122,696 @@
         </section>
 
         <!-- SECTION 1 : SHOWCASE INDUSTRIEL ÉPURÉ PAR FAMILLES (STYLE MAXAM / ORICA) -->
+                <!-- SECTION SHOWCASE : CARROUSEL COMPILÉ QUI SE DÉPLIE -->
+                <!-- SECTION SHOWCASE : CARROUSEL COMPILÉ QUI SE DÉPLIE -->
         <section class="products-showcase-section" id="showcase">
             <div class="showcase-header-wrap" data-aos="fade-up">
                 <span class="showcase-badge"><i class="fas fa-layer-group"></i> CATALOGUE TECHNIQUE PAR DIVISION</span>
                 <h2 class="showcase-title">Explorez Nos Solutions Pyrotechniques</h2>
                 <p class="showcase-subtitle">
-                    Sélectionnez une division métier ci-dessous pour découvrir nos spécifications techniques, fiches détaillées et options d'approvisionnement sécurisé.
+                    Parcourez nos gammes dans ce carrousel compilé interactif. Cliquez sur « Déplier les spécifications » pour afficher instantanément la fiche technique complète de chaque solution sans quitter la page.
                 </p>
             </div>
 
-            <!-- Onglets de sélection des grandes familles -->
-            <div class="showcase-tabs-nav" role="tablist" aria-label="Divisions de produits">
-                <button type="button" class="showcase-tab-btn active" data-target="panel-substances" role="tab" aria-selected="true">
-                    <i class="fas fa-flask"></i> Substances & Émulsions Vrac
-                </button>
-                <button type="button" class="showcase-tab-btn" data-target="panel-amorcage" role="tab" aria-selected="false">
-                    <i class="fas fa-bolt"></i> Systèmes d'Amorçage
-                </button>
-                <button type="button" class="showcase-tab-btn" data-target="panel-mmu" role="tab" aria-selected="false">
-                    <i class="fas fa-truck"></i> Unité Mobile MMU (In-Situ)
-                </button>
-                <button type="button" class="showcase-tab-btn" data-target="panel-securite" role="tab" aria-selected="false">
-                    <i class="fas fa-shield-alt"></i> Topographie & Sécurité
-                </button>
-            </div>
-
-            <!-- PANNEAU 1 : SUBSTANCES & ÉMULSIONS -->
-            <div class="showcase-panel active" id="panel-substances">
-                <!-- Bloc Vedette -->
-                <div class="showcase-featured-block">
-                    <div class="featured-media-slot">
-                        <img src="assets/citerne.jpg" alt="Nitrate d'Ammonium PPAN en vrac">
-                        <span class="featured-badge-float">MATIÈRE PREMIÈRE CERTIFIÉE</span>
-                    </div>
-                    <div class="featured-details-slot">
-                        <span class="featured-eyebrow">DIVISION SUBSTANCES ÉNERGÉTIQUES</span>
-                        <h3 class="featured-title">Nitrate d'Ammonium PPAN (Porous Prilled)</h3>
-                        <p class="featured-desc">
-                            Granulés poreux haute pureté (&gt; 99.2%) formulés pour une absorption de fioul rapide et homogène (&ge; 6.0%). Base essentielle de l'ANFO et du dopage d'émulsions lourdes en carrières et mines d'or à ciel ouvert.
-                        </p>
-                        <div class="featured-specs-grid">
-                            <div class="featured-spec-item">
-                                <strong>Pureté Chimique</strong>
-                                <span>&ge; 99.2 % NH4NO3</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Absorption Fioul</strong>
-                                <span>&ge; 6.0 %</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Densité Apparente</strong>
-                                <span>0.74 - 0.84 g/cm³</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Conditionnement</strong>
-                                <span>Sacs 25/50kg & Big Bags 1000kg</span>
-                            </div>
-                        </div>
-                        <div class="featured-actions">
-                            <a href="contact.html?prod=ppan" class="btn btn-gold">
-                                <i class="fas fa-file-invoice btn-icon-mr"></i> Demander une Cotation
-                            </a>
-                            <button type="button" class="btn btn-outline-white btn-open-product-modal" data-product="ppan">
-                                <i class="fas fa-info-circle btn-icon-mr"></i> Fiche Complète
-                            </button>
-                        </div>
-                    </div>
+            <!-- BARRE DE CONTRÔLES & FILTRES DU CARROUSEL -->
+            <div class="compiled-carousel-controls-bar">
+                <div class="compiled-filters-group" role="tablist" aria-label="Filtres de produits">
+                    <button type="button" class="compiled-filter-btn active" data-filter="all"><i class="fas fa-th-large"></i> Tout afficher <span class="filter-qty">(12)</span></button>
+                    <button type="button" class="compiled-filter-btn" data-filter="substances"><i class="fas fa-flask"></i> Substances & Émulsions <span class="filter-qty">(4)</span></button>
+                    <button type="button" class="compiled-filter-btn" data-filter="amorcage"><i class="fas fa-bolt"></i> Systèmes d'Amorçage <span class="filter-qty">(4)</span></button>
+                    <button type="button" class="compiled-filter-btn" data-filter="mmu"><i class="fas fa-truck"></i> Unité Mobile MMU <span class="filter-qty">(2)</span></button>
+                    <button type="button" class="compiled-filter-btn" data-filter="securite"><i class="fas fa-satellite-dish"></i> Topographie & HSE <span class="filter-qty">(2)</span></button>
                 </div>
-
-                <!-- Slider Manuel des Produits de la Division -->
-                <div class="slider-controls-bar">
-                    <h4 class="slider-heading">Produits de la Gamme Substances & Émulsions</h4>
-                    <div class="slider-nav-btns">
-                        <button type="button" class="slider-arrow-btn" data-dir="prev" data-track="track-substances" aria-label="Produits précédents">
-                            <i class="fas fa-arrow-left"></i>
-                        </button>
-                        <button type="button" class="slider-arrow-btn" data-dir="next" data-track="track-substances" aria-label="Produits suivants">
-                            <i class="fas fa-arrow-right"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="manual-products-track" id="track-substances">
-                    <!-- Carte PPAN -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">PPAN</span>
-                            <img src="assets/citerne.jpg" alt="Nitrate d'Ammonium PPAN">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Nitrate d'Ammonium PPAN</h4>
-                            <p class="manual-card-desc">Granulés poreux pour fabrication ANFO haute énergie.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Pureté &gt; 99.2%</span>
-                                <span class="manual-chip">Big Bags 1000 kg</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="ppan">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=ppan" class="manual-btn-quote">Devis</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Carte Émulsion S100 -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">ÉMULSION</span>
-                            <img src="assets/qui sommes nous bande.jpg" alt="Émulsion Vrac S100">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Émulsion Vrac S100 & Anfex</h4>
-                            <p class="manual-card-desc">Matrice d'abattage pompable résistante à l'eau pour forages noyés.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Densité 1.05-1.25</span>
-                                <span class="manual-chip">Anti-NOx</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="emulsion">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=emulsion" class="manual-btn-quote">Devis</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Carte ANFO Sacs -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">ANFO LABÉLISÉ</span>
-                            <img src="assets/citerne.jpg" alt="ANFO Conditionné Golden Eagle">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">ANFO Conditionné 25 kg</h4>
-                            <p class="manual-card-desc">Mélange nitrate-fioul prêt à l'emploi sous label Golden Eagle.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Sacs 25 kg étanches</span>
-                                <span class="manual-chip">Mélange régulier</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="ppan">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=ppan" class="manual-btn-quote">Devis</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Carte Nitrate 130 -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">SOLUTION NA 130</span>
-                            <img src="assets/citerne.jpg" alt="Solution Nitrate NA 130">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Nitrate d'Ammonium NA 130</h4>
-                            <p class="manual-card-desc">Solution liquide haute concentration pour usine de fabrication d'émulsion.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Citerne IVECO</span>
-                                <span class="manual-chip">Livraison sécurisée</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="ppan">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=ppan" class="manual-btn-quote">Devis</a>
-                            </div>
-                        </div>
+                <div class="compiled-actions-group">
+                    <button type="button" class="btn-toggle-all-cards" id="btnToggleAllCards"><i class="fas fa-expand-alt"></i> <span>Tout déplier</span></button>
+                    <div class="compiled-arrows-group">
+                        <button type="button" class="compiled-arrow-nav" id="compiledPrev" aria-label="Précédent"><i class="fas fa-chevron-left"></i></button>
+                        <button type="button" class="compiled-arrow-nav" id="compiledNext" aria-label="Suivant"><i class="fas fa-chevron-right"></i></button>
                     </div>
                 </div>
             </div>
 
-            <!-- PANNEAU 2 : AMORÇAGE & DÉTONATION -->
-            <div class="showcase-panel" id="panel-amorcage"><span id="boosters"></span><span>
-                <!-- Bloc Vedette -->
-                <div class="showcase-featured-block">
-                    <div class="featured-media-slot">
-                        <img src="assets/IMG-20260909-WA0019.jpg" alt="Boosters Pentolite et Magnum">
-                        <span class="featured-badge-float">HAUTE VÉLOCITÉ DE DÉTONATION</span>
+            <!-- PISTE DU CARROUSEL COMPILÉ QUI SE DÉPLIE -->
+            <div class="compiled-carousel-track" id="compiledCarouselTrack">
+                <!-- CARTE COMPILÉE : Nitrate d'Ammonium PPAN -->
+                <div class="compiled-product-card" data-category="substances" id="card-ppan">
+                    <div class="compiled-card-media">
+                        <img src="assets/citerne.jpg" alt="Nitrate d'Ammonium PPAN">
+                        <span class="compiled-pill-badge"><i class="fas fa-flask"></i> Substance Énergétique</span>
+                        <span class="compiled-pill-status">En Stock & Vrac</span>
                     </div>
-                    <div class="featured-details-slot">
-                        <span class="featured-eyebrow">DIVISION SYSTÈMES D'AMORÇAGE</span>
-                        <h3 class="featured-title">Boosters Pentolite & Magnum Boosters</h3>
-                        <p class="featured-desc">
-                            Charges relais haute densité garantissant une vitesse de détonation supérieure à 7 500 m/s. Conçues pour l'initiation puissante et instantanée des colonnes d'émulsion vrac et d'ANFO en trou de tir profond.
-                        </p>
-                        <div class="featured-specs-grid">
-                            <div class="featured-spec-item">
-                                <strong>Vitesse de Détonation (VOD)</strong>
-                                <span>&gt; 7 500 m/s</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Grammages</strong>
-                                <span>150g, 400g, 500g, 900g</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Tenue Hydrostatique</strong>
-                                <span>&gt; 7 jours sous 5 bars</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Compatibilité</strong>
-                                <span>Électrique, Électronique, Cordeau</span>
-                            </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Matière Première Industrielle</span>
+                        <h3 class="compiled-card-title">Nitrate d'Ammonium PPAN</h3>
+                        <p class="compiled-card-desc">Granulés poreux haute pureté sélectionnés auprès de producteurs certifiés ISO 9001. Formulé pour absorber le fioul de manière optimale et garantir un dégagement d'énergie maximal.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">Pureté ≥ 99.2%</span>
+                            <span class="compiled-chip">Absorption ≥ 6.0%</span>
+                            <span class="compiled-chip">Big Bags 1000 kg</span>
                         </div>
-                        <div class="featured-actions">
-                            <a href="contact.html?prod=boosters" class="btn btn-gold">
-                                <i class="fas fa-file-invoice btn-icon-mr"></i> Demander une Cotation
-                            </a>
-                            <button type="button" class="btn btn-outline-white btn-open-product-modal" data-product="boosters">
-                                <i class="fas fa-info-circle btn-icon-mr"></i> Fiche Complète
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slider Manuel Amorçage -->
-                <div class="slider-controls-bar">
-                    <h4 class="slider-heading">Produits de la Gamme Amorçage & Détonation</h4>
-                    <div class="slider-nav-btns">
-                        <button type="button" class="slider-arrow-btn" data-dir="prev" data-track="track-amorcage" aria-label="Produits précédents">
-                            <i class="fas fa-arrow-left"></i>
-                        </button>
-                        <button type="button" class="slider-arrow-btn" data-dir="next" data-track="track-amorcage" aria-label="Produits suivants">
-                            <i class="fas fa-arrow-right"></i>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-ppan">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
                         </button>
                     </div>
-                </div>
-
-                <div class="manual-products-track" id="track-amorcage">
-                    <!-- Boosters -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">PENTOLITE</span>
-                            <img src="assets/IMG-20260909-WA0019.jpg" alt="Boosters Pentolite">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Boosters & Magnum Boosters</h4>
-                            <p class="manual-card-desc">Charges relais haute densité pour amorçage fond de trou.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">VOD &gt; 7500 m/s</span>
-                                <span class="manual-chip">150g à 900g</span>
+                    <div class="compiled-specs-drawer" id="drawer-ppan">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Pureté Chimique</span>
+                                <span class="spec-val">≥ 99.2 % NH4NO3</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="boosters">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=boosters" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Capacité d'Absorption Fioul</span>
+                                <span class="spec-val">≥ 6.0 %</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- Détonateurs Électroniques -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">NUMÉRIQUE</span>
-                            <img src="assets/IMG-20260909-WA0019.jpg" alt="Détonateurs Électroniques">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Détonateurs Électroniques</h4>
-                            <p class="manual-card-desc">Précision à la milliseconde pour contrôle des vibrations et concassage.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Précision 1 ms</span>
-                                <span class="manual-chip">Test bidirectionnel</span>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Densité Apparente</span>
+                                <span class="spec-val">0.74 - 0.84 g/cm³</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="detonateurs">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=detonateurs" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Conditionnement</span>
+                                <span class="spec-val">Big Bags 1000 kg ou sacs 25/50 kg</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Classification Transport</span>
+                                <span class="spec-val">N° ONU 1942 - Classe 5.1</span>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- IED Électrique -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">INSTANTANÉ</span>
-                            <img src="assets/IMG-20260909-WA0019.jpg" alt="Détonateurs Électriques Instantanés">
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Fabrication de l'ANFO et dopage d'émulsions lourdes pour carrières et mines d'or à ciel ouvert.</p>
                         </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">IED Détonateurs Électriques</h4>
-                            <p class="manual-card-desc">Détonateurs instantanés fiables avec protection antistatique.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Réaction &lt; 2ms</span>
-                                <span class="manual-chip">Fils renforcés</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="ied">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=ied" class="manual-btn-quote">Devis</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Cordeaux Détonateurs -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">TRUNLINE</span>
-                            <img src="assets/IMG-20260909-WA0019.jpg" alt="Cordeaux Détonateurs">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Cordeaux Détonateurs & Splitex</h4>
-                            <p class="manual-card-desc">Lignes pyrotechniques à âme pentrite et relais de surface.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">10 à 40 g/m</span>
-                                <span class="manual-chip">Gaine textile</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="cordeaux">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=cordeaux" class="manual-btn-quote">Devis</a>
-                            </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=ppan" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-ppan"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- PANNEAU 3 : UNITÉ MMU & FORAGE -->
-            <div class="showcase-panel" id="panel-mmu"><span id="mmu"></span><span>
-                <!-- Bloc Vedette -->
-                <div class="showcase-featured-block">
-                    <div class="featured-media-slot">
-                        <img src="assets/Camion-de-dynamitage-1024x768.jpeg" alt="Camion MMU sur châssis IVECO">
-                        <span class="featured-badge-float">TECHNOLOGIE MOBILE IN-SITU</span>
+                <!-- CARTE COMPILÉE : Émulsion Vrac S100 & Anfex -->
+                <div class="compiled-product-card" data-category="substances" id="card-emulsion">
+                    <div class="compiled-card-media">
+                        <img src="assets/qui sommes nous bande.jpg" alt="Émulsion Vrac S100 & Anfex">
+                        <span class="compiled-pill-badge"><i class="fas fa-tint"></i> Émulsion Vrac</span>
+                        <span class="compiled-pill-status">Hydrofuge 100%</span>
                     </div>
-                    <div class="featured-details-slot">
-                        <span class="featured-eyebrow">FLEURON TECHNOLOGIQUE MINIER</span>
-                        <h3 class="featured-title">Unité Mobile MMU (Mobile Manufacturing Unit)</h3>
-                        <p class="featured-desc">
-                            Camion-usine tout-terrain sur châssis IVECO équipé d'une centrale automatisée de dosage et de pompage. Il achemine des matières non explosives et prépare l'émulsion directement lors de l'injection en fond de trou foré.
-                        </p>
-                        <div class="featured-specs-grid">
-                            <div class="featured-spec-item">
-                                <strong>Débit d'Injection</strong>
-                                <span>Jusqu'à 300 kg/min</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Porteur Tout-Terrain</strong>
-                                <span>Châssis IVECO 6x4 / 6x6</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Sensibilisation</strong>
-                                <span>Uniquement fond de trou</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Sécurité Routière</strong>
-                                <span>100% Inerte en transit</span>
-                            </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Matrice Pompable In-Situ</span>
+                        <h3 class="compiled-card-title">Émulsion Vrac S100 & Anfex</h3>
+                        <p class="compiled-card-desc">Matrice d'abattage hautement stable et pompable. Résistance absolue à l'eau permettant de charger efficacement des trous de mine inondés sans dégradation de la colonne explosive.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">VOD 4500-5800 m/s</span>
+                            <span class="compiled-chip">Densité 1.05-1.25</span>
+                            <span class="compiled-chip">Résistance Eau Totale</span>
                         </div>
-                        <div class="featured-actions">
-                            <a href="contact.html?prod=mmu" class="btn btn-gold">
-                                <i class="fas fa-truck-monster btn-icon-mr"></i> Réserver l'Unité MMU
-                            </a>
-                            <button type="button" class="btn btn-outline-white btn-open-product-modal" data-product="mmu">
-                                <i class="fas fa-info-circle btn-icon-mr"></i> Fiche Complète
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slider Manuel MMU & Forage -->
-                <div class="slider-controls-bar">
-                    <h4 class="slider-heading">Équipements Mobiles & Foration</h4>
-                    <div class="slider-nav-btns">
-                        <button type="button" class="slider-arrow-btn" data-dir="prev" data-track="track-mmu" aria-label="Produits précédents">
-                            <i class="fas fa-arrow-left"></i>
-                        </button>
-                        <button type="button" class="slider-arrow-btn" data-dir="next" data-track="track-mmu" aria-label="Produits suivants">
-                            <i class="fas fa-arrow-right"></i>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-emulsion">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
                         </button>
                     </div>
-                </div>
-
-                <div class="manual-products-track" id="track-mmu">
-                    <!-- MMU -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">MMU USINE</span>
-                            <img src="assets/Camion-de-dynamitage-1024x768.jpeg" alt="Camion MMU IVECO">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Camion MMU sur Châssis IVECO</h4>
-                            <p class="manual-card-desc">Centrale mobile automatisée de fabrication et d'injection d'émulsion.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Débit 300 kg/min</span>
-                                <span class="manual-chip">Châssis 6x4 / 6x6</span>
+                    <div class="compiled-specs-drawer" id="drawer-emulsion">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Densité de la Matrice</span>
+                                <span class="spec-val">1.05 - 1.25 g/cm³ (modulable)</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="mmu">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=mmu" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Vitesse de Détonation (VOD)</span>
+                                <span class="spec-val">4 500 à 5 800 m/s</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- Foreuses de Surface -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">FORATION</span>
-                            <img src="assets/quarry_hero_natural.jpg" alt="Foreuses de Surface">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Foreuses de Surface</h4>
-                            <p class="manual-card-desc">Machines de foration haute performance pour mines et carrières.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Forage DTH</span>
-                                <span class="manual-chip">76 mm à 203 mm</span>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Sensibilité aux Chocs</span>
+                                <span class="spec-val">Faible (sécurité maximale de transport)</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="foreuses">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=foreuses" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Résistance à l'Eau</span>
+                                <span class="spec-val">Totale (immersion prolongée garantie)</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Classification Transport</span>
+                                <span class="spec-val">N° ONU 3375 - Classe 5.1</span>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- Outillage et Taillants -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">PIÈCES D'USURE</span>
-                            <img src="assets/quarry_hero_natural.jpg" alt="Taillants et Outillage de Foration">
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Tirs primaires en roche dure sous nappe phréatique et exploitation de fosses minières humides.</p>
                         </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Taillants & Tiges de Forage</h4>
-                            <p class="manual-card-desc">Taillants carbure et marteaux fond de trou pour roches dures.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Acier spécial</span>
-                                <span class="manual-chip">Haut rendement</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="foreuses">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=foreuses" class="manual-btn-quote">Devis</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Flotte Logistique IVECO -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">LOGISTIQUE</span>
-                            <img src="assets/citerne.jpg" alt="Camions IVECO et Camionnettes Toyota Hino">
-                        </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Flotte Logistique IVECO & Hino</h4>
-                            <p class="manual-card-desc">Acheminement sécurisé sous escorte des produits chimiques et accessoires.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Camions IVECO</span>
-                                <span class="manual-chip">Toyota Hino</span>
-                            </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="mmu">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=transport" class="manual-btn-quote">Devis</a>
-                            </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=emulsion" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-emulsion"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- PANNEAU 4 : TOPOGRAPHIE & SÉCURITÉ -->
-            <div class="showcase-panel" id="panel-securite">
-                <!-- Bloc Vedette -->
-                <div class="showcase-featured-block">
-                    <div class="featured-media-slot">
-                        <img src="assets/topographe-golden.jpg" alt="Matériel Topographique Trimble">
-                        <span class="featured-badge-float">GÉOMATIQUE DE HAUTE PRÉCISION</span>
+                <!-- CARTE COMPILÉE : ANFO Industriel & Nitroglycérine -->
+                <div class="compiled-product-card" data-category="substances" id="card-anfo">
+                    <div class="compiled-card-media">
+                        <img src="assets/citerne.jpg" alt="ANFO Industriel & Nitroglycérine">
+                        <span class="compiled-pill-badge"><i class="fas fa-fire"></i> Explosif Vrac</span>
+                        <span class="compiled-pill-status">Haute Énergie</span>
                     </div>
-                    <div class="featured-details-slot">
-                        <span class="featured-eyebrow">DIVISION GÉOMATIQUE & SÉCURITÉ</span>
-                        <h3 class="featured-title">Stations GPS RTK & Drones Trimble</h3>
-                        <p class="featured-desc">
-                            Instruments topographiques différentiels Trimble de dernière génération pour l'implantation millimétrique des trous de mine, le relevé photogrammétrique par drone et le calcul certifié des cubatures abattues.
-                        </p>
-                        <div class="featured-specs-grid">
-                            <div class="featured-spec-item">
-                                <strong>Précision Géométrique</strong>
-                                <span>Centimétrique RTK</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Modélisation 3D</strong>
-                                <span>MNT & Orthophotographies</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Optimisation</strong>
-                                <span>Maille de tir sur mesure</span>
-                            </div>
-                            <div class="featured-spec-item">
-                                <strong>Cubatures</strong>
-                                <span>Calcul certifié avant/après</span>
-                            </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Explosif Traditionnel d'Abattage</span>
+                        <h3 class="compiled-card-title">ANFO Industriel & Nitroglycérine</h3>
+                        <p class="compiled-card-desc">Mélange stœchiométrique précis de nitrate d'ammonium et de carburant hydrocarboné. Solution économique et très efficace pour les terrains miniers secs.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">94% PPAN + 6% Fioul</span>
+                            <span class="compiled-chip">VOD 3200-4200 m/s</span>
+                            <span class="compiled-chip">Sacs 25 kg / Vrac</span>
                         </div>
-                        <div class="featured-actions">
-                            <a href="contact.html?prod=topo" class="btn btn-gold">
-                                <i class="fas fa-map-marked-alt btn-icon-mr"></i> Demander une Étude Topo
-                            </a>
-                            <button type="button" class="btn btn-outline-white btn-open-product-modal" data-product="trimble">
-                                <i class="fas fa-info-circle btn-icon-mr"></i> Fiche Complète
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slider Manuel Topographie & Sécurité -->
-                <div class="slider-controls-bar">
-                    <h4 class="slider-heading">Instruments de Contrôle & Sécurité</h4>
-                    <div class="slider-nav-btns">
-                        <button type="button" class="slider-arrow-btn" data-dir="prev" data-track="track-securite" aria-label="Produits précédents">
-                            <i class="fas fa-arrow-left"></i>
-                        </button>
-                        <button type="button" class="slider-arrow-btn" data-dir="next" data-track="track-securite" aria-label="Produits suivants">
-                            <i class="fas fa-arrow-right"></i>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-anfo">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
                         </button>
                     </div>
+                    <div class="compiled-specs-drawer" id="drawer-anfo">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Composition Stœchiométrique</span>
+                                <span class="spec-val">94% PPAN poreux + 6% fioul N°2</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Vitesse de Détonation (VOD)</span>
+                                <span class="spec-val">3 200 à 4 200 m/s</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Densité en Vrac</span>
+                                <span class="spec-val">0.80 - 0.85 g/cm³</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Conditionnement</span>
+                                <span class="spec-val">Sacs polyéthylène 25 kg ou dépotage vrac</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Classification Transport</span>
+                                <span class="spec-val">N° ONU 0082 - Classe 1.1D</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Abattage en carrières BTP, massifs rocheux secs et découpage de gradins en exploitation minière.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=anfo" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-anfo"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
+                        </div>
+                    </div>
                 </div>
-
-                <div class="manual-products-track" id="track-securite">
-                    <!-- Trimble -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">TRIMBLE RTK</span>
-                            <img src="assets/topographe-golden.jpg" alt="Stations GPS Trimble">
+                <!-- CARTE COMPILÉE : Additifs Stabilisants & Huiles -->
+                <div class="compiled-product-card" data-category="substances" id="card-additifs">
+                    <div class="compiled-card-media">
+                        <img src="assets/formation.jpg" alt="Additifs Stabilisants & Huiles">
+                        <span class="compiled-pill-badge"><i class="fas fa-vial"></i> Agents Tensioactifs</span>
+                        <span class="compiled-pill-status">Formule Tropicalisée</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Chimie de Formulation Minière</span>
+                        <h3 class="compiled-card-title">Additifs Stabilisants & Huiles</h3>
+                        <p class="compiled-card-desc">Huiles émulsifiantes et stabilisants chimiques développés pour résister aux amplitudes thermiques et conditions climatiques sahéliennes du Burkina Faso.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">Anti-cristallisation</span>
+                            <span class="compiled-chip">Stabilité Tropicale</span>
+                            <span class="compiled-chip">Fûts 200L & IBC</span>
                         </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Stations GPS RTK & Drones</h4>
-                            <p class="manual-card-desc">Implantation précise des mailles de forage et contrôle 3D du front.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Précision RTK</span>
-                                <span class="manual-chip">Drones photogrammétrie</span>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-additifs">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-additifs">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Fonction Principale</span>
+                                <span class="spec-val">Agents tensioactifs polymériques stabilisants</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="trimble">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=topo" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Résistance Thermique</span>
+                                <span class="spec-val">Testé jusqu'à 65°C sans séparation</span>
                             </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Compatibilité</span>
+                                <span class="spec-val">Solutions de nitrate et matrices MMU</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Conditionnement</span>
+                                <span class="spec-val">Fûts 200 litres & Conteneurs IBC 1000L</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Classification Transport</span>
+                                <span class="spec-val">Matière non soumise au transport TMD</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Formulation continue de matrices d'émulsion sur site minier sans cristallisation prématurée.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=additifs" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-additifs"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
                         </div>
                     </div>
-
-                    <!-- Exploseurs -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">EXPLOSEURS</span>
-                            <img src="assets/IMG-20260909-WA0017.jpg" alt="Exploseurs Séquentiels">
+                </div>
+                <!-- CARTE COMPILÉE : Boosters Pentolite (Cast Boosters) -->
+                <div class="compiled-product-card" data-category="amorcage" id="card-boosters">
+                    <span id="boosters" class="anchor-offset"></span>
+                    <div class="compiled-card-media">
+                        <img src="assets/quarry_hero_natural.jpg" alt="Boosters Pentolite (Cast Boosters)">
+                        <span class="compiled-pill-badge"><i class="fas fa-bolt"></i> Système d'Amorçage</span>
+                        <span class="compiled-pill-status">VOD > 7500 m/s</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Amorçage Haute Énergie</span>
+                        <h3 class="compiled-card-title">Boosters Pentolite (Cast Boosters)</h3>
+                        <p class="compiled-card-desc">Relais d'amorçage haute densité coulés dans une coque plastique renforcée. Fournissent la pression de détonation requise pour initier instantanément les émulsions lourdes.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">PETN / TNT Haute Pureté</span>
+                            <span class="compiled-chip">VOD > 7500 m/s</span>
+                            <span class="compiled-chip">150g à 900g</span>
                         </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Exploseurs Séquentiels & Ohmmètres</h4>
-                            <p class="manual-card-desc">Postes de tir à décharge capacitive et testeurs de ligne antidéflagrants.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Tension 1200 V</span>
-                                <span class="manual-chip">Sécurité double clé</span>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-boosters">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-boosters">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Composition Énergétique</span>
+                                <span class="spec-val">Mélange PETN / TNT haute pureté</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="exploseurs">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=materiel" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Densité Nominale</span>
+                                <span class="spec-val">≥ 1.60 g/cm³</span>
                             </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Vitesse de Détonation (VOD)</span>
+                                <span class="spec-val">> 7 500 m/s</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Pression de Détonation</span>
+                                <span class="spec-val">Supérieure à 220 kbar</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Formats Disponibles</span>
+                                <span class="spec-val">150g, 400g, 500g et 900g (avec puits dét.)</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Initiation primaire des colonnes d'émulsion et d'ANFO au fond des trous de foration profonds.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=boosters" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-boosters"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
                         </div>
                     </div>
-
-                    <!-- Sirènes de Tir -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">ALERTE PÉRIMÈTRE</span>
-                            <img src="assets/IMG-20260909-WA0017.jpg" alt="Sirènes de Tir">
+                </div>
+                <!-- CARTE COMPILÉE : Détonateurs Électroniques -->
+                <div class="compiled-product-card" data-category="amorcage" id="card-deto-elec">
+                    <div class="compiled-card-media">
+                        <img src="assets/IMG-20260909-WA0019.jpg" alt="Détonateurs Électroniques">
+                        <span class="compiled-pill-badge"><i class="fas fa-microchip"></i> Détonation Électronique</span>
+                        <span class="compiled-pill-status">Précision ± 1 ms</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Contrôle Sismique & Fragmentation</span>
+                        <h3 class="compiled-card-title">Détonateurs Électroniques</h3>
+                        <p class="compiled-card-desc">Système de mise à feu programmable offrant une précision temporelle millimétrique. Réduit drastiquement les vibrations environnementales et optimise la fragmentation de la roche.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">Précision ± 1 ms</span>
+                            <span class="compiled-chip">Délai 1-20 000 ms</span>
+                            <span class="compiled-chip">Traçabilité RFID</span>
                         </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">Sirènes d'Évacuation & Alerte</h4>
-                            <p class="manual-card-desc">Signalisation sonore haute portée pour la sécurisation du périmètre de tir.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Portée &gt; 2.5 km</span>
-                                <span class="manual-chip">Batterie autonome</span>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-deto-elec">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-deto-elec">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Plage de Programmation</span>
+                                <span class="spec-val">1 ms à 20 000 ms par incrément de 1 ms</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="sirenes">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=sirenes" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Précision Chronologique</span>
+                                <span class="spec-val">± 1 ms sur toute la plage de tir</span>
                             </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Sécurité Électrique</span>
+                                <span class="spec-val">Protection contre les courants vagabonds & foudre</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Traçabilité</span>
+                                <span class="spec-val">Puce RFID intégrée & lecture optique code-barres</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Classification Transport</span>
+                                <span class="spec-val">N° ONU 0255 - Classe 1.4B</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Tirs de carrières proches des zones habitées, tirs de découpage précis et tirs massifs en fosse.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=deto-elec" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-deto-elec"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
                         </div>
                     </div>
-
-                    <!-- EPI Artificiers -->
-                    <div class="manual-product-card">
-                        <div class="manual-card-img">
-                            <span class="manual-card-badge">PROTECTION HSE</span>
-                            <img src="assets/formation.jpg" alt="EPI Artificiers">
+                </div>
+                <!-- CARTE COMPILÉE : Cordeau Détonant Renforcé -->
+                <div class="compiled-product-card" data-category="amorcage" id="card-cordeau">
+                    <div class="compiled-card-media">
+                        <img src="assets/formation.jpg" alt="Cordeau Détonant Renforcé">
+                        <span class="compiled-pill-badge"><i class="fas fa-network-wired"></i> Cordeau Détonant</span>
+                        <span class="compiled-pill-status">Gaine Renforcée</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Lignes de Tir & Pré-découpage</span>
+                        <h3 class="compiled-card-title">Cordeau Détonant Renforcé</h3>
+                        <p class="compiled-card-desc">Cordeau souple à âme de PETN microcristallin enveloppé d'une tresse textile et d'une gaine PVC étanche. Idéal pour les réseaux de surface et les tirs de pré-découpage de talus.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">PETN 10 à 80 g/m</span>
+                            <span class="compiled-chip">VOD ~7000 m/s</span>
+                            <span class="compiled-chip">Bobines 100-500m</span>
                         </div>
-                        <div class="manual-card-body">
-                            <h4 class="manual-card-title">EPI Certifiés pour Artificiers</h4>
-                            <p class="manual-card-desc">Vêtements antistatiques, casques à écran facial et protections auditives.</p>
-                            <div class="manual-card-chips">
-                                <span class="manual-chip">Norme EN 1149-5</span>
-                                <span class="manual-chip">Anti-étincelles</span>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-cordeau">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-cordeau">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Charge Linéaire de PETN</span>
+                                <span class="spec-val">10 g/m, 20 g/m, 40 g/m et 80 g/m</span>
                             </div>
-                            <div class="manual-card-actions">
-                                <button type="button" class="manual-btn-detail btn-open-product-modal" data-product="epi">
-                                    <i class="fas fa-info-circle"></i> Fiche
-                                </button>
-                                <a href="contact.html?prod=epi" class="manual-btn-quote">Devis</a>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Vitesse de Détonation (VOD)</span>
+                                <span class="spec-val">Environ 7 000 m/s</span>
                             </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Résistance à la Traction</span>
+                                <span class="spec-val">Supérieure à 65 kg</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Étanchéité</span>
+                                <span class="spec-val">Revêtement vinyle haute résistance hydrofuge</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Conditionnement</span>
+                                <span class="spec-val">Bobines sécurisées de 100 m, 250 m et 500 m</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Liaison de surface entre trous de tir, tirs de parois lisses et fragmentation secondaire.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=cordeau" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-cordeau"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- CARTE COMPILÉE : Détonateurs Non-Électriques -->
+                <div class="compiled-product-card" data-category="amorcage" id="card-deto-nonel">
+                    <div class="compiled-card-media">
+                        <img src="assets/IMG-20260909-WA0017.jpg" alt="Détonateurs Non-Électriques">
+                        <span class="compiled-pill-badge"><i class="fas fa-broadcast-tower"></i> Non-Électrique (Nonel)</span>
+                        <span class="compiled-pill-status">Sécurité Courants Vagabonds</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Systèmes Shock Tube Traditionnels</span>
+                        <h3 class="compiled-card-title">Détonateurs Non-Électriques</h3>
+                        <p class="compiled-card-desc">Système d'amorçage pyrotechnique à tube de transmission antichoc. Insensible aux interférences électromagnétiques, charges statiques et orages tropicaux.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">Tube 3 Couches</span>
+                            <span class="compiled-chip">Délais Surface/Fond</span>
+                            <span class="compiled-chip">Insensible Électricité</span>
+                        </div>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-deto-nonel">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-deto-nonel">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Signal de Transmission</span>
+                                <span class="spec-val">Onde de choc interne à ~2 000 m/s</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Délais Fond de Trou</span>
+                                <span class="spec-val">250 ms, 400 ms, 500 ms (haute précision)</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Connecteurs de Surface</span>
+                                <span class="spec-val">Blocs de raccordement clipsables 17 ms, 25 ms, 42 ms</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Résistance Mécanique</span>
+                                <span class="spec-val">Tube résistant à l'étirement et au pincement</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Classification Transport</span>
+                                <span class="spec-val">N° ONU 0360 - Classe 1.1B</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Tirs de mines à ciel ouvert et carrières dans les zones soumises à de fréquents orages sahéliens.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=deto-nonel" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-deto-nonel"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- CARTE COMPILÉE : Unité Mobile MMU (Châssis IVECO) -->
+                <div class="compiled-product-card" data-category="mmu" id="card-mmu">
+                    <span id="mmu" class="anchor-offset"></span>
+                    <div class="compiled-card-media">
+                        <img src="assets/Camion-de-dynamitage-1024x768.jpeg" alt="Unité Mobile MMU (Châssis IVECO)">
+                        <span class="compiled-pill-badge"><i class="fas fa-truck"></i> Unité Mobile MMU</span>
+                        <span class="compiled-pill-status">Châssis Lourd IVECO</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Usine Mobile In-Situ</span>
+                        <h3 class="compiled-card-title">Unité Mobile MMU (Châssis IVECO)</h3>
+                        <p class="compiled-card-desc">Véritable usine de fabrication d'émulsion montée sur camion tout-terrain renforcé. Transporte séparément les réactifs inertes et fabrique l'explosif directement au trou de mine.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">Capacité 10-18T</span>
+                            <span class="compiled-chip">Débit 150-350 kg/min</span>
+                            <span class="compiled-chip">Automate PLC</span>
+                        </div>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-mmu">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-mmu">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Châssis Porteur</span>
+                                <span class="spec-val">IVECO Trakker 6x4 ou 8x4 renforcé mines</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Capacité d'Emport Produits</span>
+                                <span class="spec-val">10 à 18 tonnes de matières premières</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Débit de Pompage Continu</span>
+                                <span class="spec-val">150 à 350 kg/minute réglable</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Système de Contrôle</span>
+                                <span class="spec-val">Automate PLC embarqué avec télémesure</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Sécurité de Transport</span>
+                                <span class="spec-val">Produits inertes non explosifs sur route publique</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Chargement continu de grandes volées de tirs en mines d'or, réduction radicale des temps d'arrêt.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=mmu" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-mmu"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- CARTE COMPILÉE : Système de Pompage & Flexibles MMU -->
+                <div class="compiled-product-card" data-category="mmu" id="card-mmu-pompe">
+                    <div class="compiled-card-media">
+                        <img src="assets/camion.jpg" alt="Système de Pompage & Flexibles MMU">
+                        <span class="compiled-pill-badge"><i class="fas fa-cogs"></i> Équipement MMU</span>
+                        <span class="compiled-pill-status">Inox Haute Précision</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Dosage & Injection Fond de Trou</span>
+                        <h3 class="compiled-card-title">Système de Pompage & Flexibles MMU</h3>
+                        <p class="compiled-card-desc">Ligne de refoulement et d'injection télescopique avec lubrification d'eau en ligne pour un remplissage homogène des trous de mine sans risque de coincement ni bulles d'air.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">Pompe Inox Étanche</span>
+                            <span class="compiled-chip">Bras Télescopique 270°</span>
+                            <span class="compiled-chip">Lubrification Eau</span>
+                        </div>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-mmu-pompe">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-mmu-pompe">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Technologie de Pompage</span>
+                                <span class="spec-val">Pompe à rotor hélicoïdal inox haute précision</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Lubrification en Ligne</span>
+                                <span class="spec-val">Anneau d'eau injecté pour réduire les frottements</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Longueur du Flexible</span>
+                                <span class="spec-val">40 à 60 mètres renforcé antistatique</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Enrouleur Hydraulique</span>
+                                <span class="spec-val">Commande déportée pour l'opérateur artificier</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Précision de Dosage</span>
+                                <span class="spec-val">Tolérance inférieure à ± 1.5%</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Injection d'émulsion en trous verticaux ou inclinés, avec contrôle précis de la hauteur de colonne.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=mmu-pompe" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-mmu-pompe"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- CARTE COMPILÉE : Stations GPS RTK & Drones Trimble -->
+                <div class="compiled-product-card" data-category="securite" id="card-gps-trimble">
+                    <div class="compiled-card-media">
+                        <img src="assets/topographie-gps.jpg" alt="Stations GPS RTK & Drones Trimble">
+                        <span class="compiled-pill-badge"><i class="fas fa-satellite-dish"></i> Topographie & Drone</span>
+                        <span class="compiled-pill-status">Précision Centimétrique</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Géodésie & Cubature Minière</span>
+                        <h3 class="compiled-card-title">Stations GPS RTK & Drones Trimble</h3>
+                        <p class="compiled-card-desc">Instruments géodésiques de haute précision et vecteurs aériens pour l'implantation au millimètre des mailles de forage, le levé des fronts de taille et le calcul des volumes.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">GPS RTK Centimétrique</span>
+                            <span class="compiled-chip">LiDAR & Orthophoto</span>
+                            <span class="compiled-chip">Calculs 3D</span>
+                        </div>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-gps-trimble">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-gps-trimble">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Précision Horizontale / Vert.</span>
+                                <span class="spec-val">1 cm + 1 ppm (mode RTK temps réel)</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Couverture Photogrammétrique</span>
+                                <span class="spec-val">Drone dédié avec capteur haute résolution 42 MP</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Génération 3D</span>
+                                <span class="spec-val">Modèles numériques de terrain (MNT) et cubatures</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Connectivité</span>
+                                <span class="spec-val">Export direct vers les logiciels de simulation de tir</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Robustesse</span>
+                                <span class="spec-val">Certification IP67 résistant à la poussière latéritique</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Implantation des trous de tir, contrôle de déviation de forage et calcul des volumes abattus.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=gps-trimble" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-gps-trimble"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- CARTE COMPILÉE : Sismographes de Tir & Équipements HSE -->
+                <div class="compiled-product-card" data-category="securite" id="card-sismographe">
+                    <div class="compiled-card-media">
+                        <img src="assets/mmu-operateur-insitu.jpg" alt="Sismographes de Tir & Équipements HSE">
+                        <span class="compiled-pill-badge"><i class="fas fa-chart-line"></i> Contrôle Sismique & HSE</span>
+                        <span class="compiled-pill-status">Normes DIN 4150 & USBM</span>
+                    </div>
+                    <div class="compiled-card-body">
+                        <span class="compiled-card-eyebrow">Conformité Environnementale & EPI</span>
+                        <h3 class="compiled-card-title">Sismographes de Tir & Équipements HSE</h3>
+                        <p class="compiled-card-desc">Enregistreurs de vibrations sismiques triaxiales et microphones de surpression aérienne. Complétés par une gamme complète d'EPI antistatiques certifiés pour artificiers.</p>
+                        <div class="compiled-chips-row">
+                            <span class="compiled-chip">Capteurs Triaxiaux</span>
+                            <span class="compiled-chip">Micro Surpression</span>
+                            <span class="compiled-chip">EPI Antistatiques</span>
+                        </div>
+                        <button type="button" class="btn-unfold-specs" aria-expanded="false" data-target="drawer-sismographe">
+                            <span class="unfold-label">Déplier les spécifications</span>
+                            <i class="fas fa-chevron-down unfold-icon"></i>
+                        </button>
+                    </div>
+                    <div class="compiled-specs-drawer" id="drawer-sismographe">
+                        <h4 class="drawer-specs-title"><i class="fas fa-clipboard-check"></i> Spécifications Techniques</h4>
+                        <div class="drawer-specs-table">
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Voies de Mesure</span>
+                                <span class="spec-val">3 canaux vélocimétriques + 1 canal pression acoustique</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Fréquence d'Échantillonnage</span>
+                                <span class="spec-val">Jusqu'à 16 000 Hz par canal</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Conformité Normative</span>
+                                <span class="spec-val">DIN 4150-3, USBM RI 8507 et OSMRE</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">EPI Artificiers Inclus</span>
+                                <span class="spec-val">Combinaisons antistatiques EN 1149-5, casques EN 397</span>
+                            </div>
+                            <div class="drawer-spec-row">
+                                <span class="spec-prop">Rapports d'Expertise</span>
+                                <span class="spec-val">Génération automatique des certificats de tir réglementaires</span>
+                            </div>
+                        </div>
+                        <div class="drawer-app-box">
+                            <strong><i class="fas fa-hard-hat"></i> Applications Terrain :</strong>
+                            <p>Mesure des vibrations aux abords des villages miniers, protection des infrastructures et sécurité du personnel.</p>
+                        </div>
+                        <div class="drawer-actions-row">
+                            <a href="contact.html?prod=sismographe" class="btn btn-gold btn-sm"><i class="fas fa-file-invoice"></i> Demander une Cotation</a>
+                            <button type="button" class="btn-drawer-collapse" data-target="drawer-sismographe"><i class="fas fa-chevron-up"></i> Réduire la fiche</button>
                         </div>
                     </div>
                 </div>
@@ -877,266 +959,7 @@
     <script src="script.js"></script>
 
     <!-- Script Onglets Métiers, Sliders Manuels & Modal Technique -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Données techniques officielles des produits
-            const productData = {
-                ppan: {
-                    title: "Nitrate d'Ammonium PPAN (Porous Prilled)",
-                    badge: "Matière Première Vrac",
-                    img: "assets/citerne.jpg",
-                    desc: "Granulés poreux haute pureté sélectionnés auprès de fournisseurs mondiaux certifiés ISO 9001. Formulé pour absorber le fioul de manière optimale et garantir un dégagement d'énergie maximal lors de l'abattage.",
-                    specs: [
-                        { label: "Pureté Chimique", val: "&ge; 99.2 % NH4NO3" },
-                        { label: "Absorption de Fioul", val: "&ge; 6.0 %" },
-                        { label: "Densité Apparente", val: "0.74 - 0.84 g/cm³" },
-                        { label: "Conditionnement", val: "Sacs 25 kg, 50 kg ou Big Bags 1 000 kg" },
-                        { label: "Origine & Norme", val: "Certifié ISO 9001 / ADR Réglementé" }
-                    ],
-                    prodParam: "ppan"
-                },
-                boosters: {
-                    title: "Boosters & Magnum Boosters Pentolite",
-                    badge: "Amorçage Haute Vélocité",
-                    img: "assets/IMG-20260909-WA0019.jpg",
-                    desc: "Charges d'amorçage haute densité composées de Pentolite (PETN / TNT). Indispensables pour amorcer instantanément les colonnes d'émulsion lourde et d'ANFO en trou de tir profond sans défaillance.",
-                    specs: [
-                        { label: "Vitesse de Détonation (VOD)", val: "&gt; 7 500 m/s" },
-                        { label: "Grammages Disponibles", val: "150g, 400g, 500g, 900g" },
-                        { label: "Résistance à l'Eau", val: "Excellente (&gt; 7 jours sous 5 bars)" },
-                        { label: "Compatibilité", val: "Détonateurs électriques, électroniques et cordeaux" }
-                    ],
-                    prodParam: "boosters"
-                },
-                emulsion: {
-                    title: "Émulsion Vrac S100 & Anfex",
-                    badge: "Fabrication In-Situ",
-                    img: "assets/qui sommes nous bande.jpg",
-                    desc: "Matrice d'émulsion d'abattage hautement sécuritaire formulée pour le pompage in-situ via camion MMU. Résistance totale à l'eau dans les forages inondés et couplage parfait roche-explosif.",
-                    specs: [
-                        { label: "Densité Modulable", val: "1.05 à 1.25 g/cm³ selon le tir" },
-                        { label: "Résistance à l'Eau", val: "100% Imperméable (idéal forages noyés)" },
-                        { label: "Émissions de Gaz", val: "Réduction drastique des NOx toxiques" },
-                        { label: "Mode d'Application", val: "Injection directe en fond de trou par camion MMU" }
-                    ],
-                    prodParam: "emulsion"
-                },
-                detonateurs: {
-                    title: "Détonateurs Électroniques Haute Précision",
-                    badge: "Timing Numérique",
-                    img: "assets/IMG-20260909-WA0019.jpg",
-                    desc: "Détonateurs programmables de dernière génération offrant une précision au millième de seconde. Permettent de modéliser des plans de tir complexes pour minimiser les vibrations et optimiser le concassage.",
-                    specs: [
-                        { label: "Plage de Retard", val: "0 à 20 000 ms par incrément de 1 ms" },
-                        { label: "Précision Temporelle", val: "&plusmn; 1 ms (fiabilité 99.99%)" },
-                        { label: "Sécurité Numérique", val: "Chiffrement matériel cryptographique" },
-                        { label: "Contrôle de Continuité", val: "Test bidirectionnel avant mise à feu" }
-                    ],
-                    prodParam: "detonateurs"
-                },
-                ied: {
-                    title: "IED - Détonateurs Électriques Instantanés",
-                    badge: "Amorçage Électrique",
-                    img: "assets/IMG-20260909-WA0019.jpg",
-                    desc: "Détonateurs électriques instantanés de haute sécurité pour les travaux de carrières, tranchées et mines à ciel ouvert. Conçus pour résister aux décharges d'électricité statique et aux courants vagabonds.",
-                    specs: [
-                        { label: "Temps de Réaction", val: "Instantané (&lt; 2 ms)" },
-                        { label: "Isolation Câblage", val: "Double gaine PVC haute résistance" },
-                        { label: "Courant d'Amorçage", val: "Normalisé pour exploseurs capacitifs" }
-                    ],
-                    prodParam: "ied"
-                },
-                cordeaux: {
-                    title: "Cordeaux Détonateurs, Splitex & Trunline",
-                    badge: "Lignes Pyrotechniques",
-                    img: "assets/IMG-20260909-WA0019.jpg",
-                    desc: "Gamme complète de cordeaux détonateurs à âme de pentrite et accessoires de surface Trunline pour les tirs de pré-découpage (Splitex) et les réseaux de tir à détonation en surface.",
-                    specs: [
-                        { label: "Charge d'Âme", val: "10 g/m, 20 g/m et 40 g/m" },
-                        { label: "Vitesse de Transmission", val: "~ 7 000 m/s" },
-                        { label: "Résistance Traction", val: "Armature textile renforcée anti-traction" }
-                    ],
-                    prodParam: "cordeaux"
-                },
-                mmu: {
-                    title: "Unité Mobile MMU sur châssis IVECO",
-                    badge: "Camion-Usine In-Situ",
-                    img: "assets/Camion-de-dynamitage-1024x768.jpeg",
-                    desc: "Camion-usine tout-terrain équipé d'une centrale de dosage et pompage automatisée. Permet la formulation in-situ de l'émulsion explosive et son injection directe dans les trous de mine forés.",
-                    specs: [
-                        { label: "Débit de Pompage", val: "Jusqu'à 300 kg/minute" },
-                        { label: "Châssis Porteur", val: "IVECO Trakker 6x4 / 6x6 tout-terrain" },
-                        { label: "Contrôle & Dosage", val: "Automate électronique embarqué avec traçabilité" },
-                        { label: "Sécurité Transport", val: "100% Inerte sur route - Zéro risque explosion" }
-                    ],
-                    prodParam: "mmu"
-                },
-                foreuses: {
-                    title: "Foreuses de Surface & Équipements de Foration",
-                    badge: "Foration Minière",
-                    img: "assets/quarry_hero_natural.jpg",
-                    desc: "Engins de forage de grande précision et accessoires de foration adaptés aux roches dures d'Afrique de l'Ouest (taillants carbure, marteaux fond de trou, tiges de foration et manchons).",
-                    specs: [
-                        { label: "Types de Foration", val: "Down-The-Hole (DTH) & Top Hammer" },
-                        { label: "Diamètres Forés", val: "76 mm à 203 mm" },
-                        { label: "Opérateurs", val: "Foreurs et mécaniciens formés et certifiés" }
-                    ],
-                    prodParam: "foreuses"
-                },
-                trimble: {
-                    title: "Stations GPS RTK & Drones Trimble",
-                    badge: "Topographie de Précision",
-                    img: "assets/topographe-golden.jpg",
-                    desc: "Équipements topographiques différentiels Trimble de dernière génération et drones photogrammétriques pour l'implantation millimétrique des tirs et le calcul précis des cubatures.",
-                    specs: [
-                        { label: "Précision Géométrique", val: "Centimétrique en temps réel (RTK)" },
-                        { label: "Modélisation 3D", val: "Orthophotographies haute résolution & MNT" },
-                        { label: "Contrôle d'Abattage", val: "Calcul certifié des volumes dynamités" }
-                    ],
-                    prodParam: "topo"
-                },
-                exploseurs: {
-                    title: "Exploseurs Séquentiels & Ohmmètres",
-                    badge: "Sécurité & Tir",
-                    img: "assets/IMG-20260909-WA0017.jpg",
-                    desc: "Postes de tir haute tension à décharge capacitive et ohmmètres de sécurité antidéflagrants pour tester l'impédance des lignes avant la mise à feu autorisée.",
-                    specs: [
-                        { label: "Tension de Décharge", val: "Jusqu'à 1 200 V pour grandes volées" },
-                        { label: "Sécurité Artificier", val: "Clé de contact et double bouton de validation" },
-                        { label: "Homologation", val: "Norme minière anti-étincelle intrinsèque" }
-                    ],
-                    prodParam: "materiel"
-                },
-                sirenes: {
-                    title: "Sirènes d'Évacuation & Alerte de Tir",
-                    badge: "Sécurité Périmètre",
-                    img: "assets/IMG-20260909-WA0017.jpg",
-                    desc: "Sirènes d'alerte électromécaniques et électroniques haute puissance pour prévenir et sécuriser le périmètre de tir avant toute détonation en mine à ciel ouvert ou carrière.",
-                    specs: [
-                        { label: "Portée Acoustique", val: "Supérieure à 2.5 kilomètres" },
-                        { label: "Alimentation", val: "Secteur 220V ou batterie autonome 12/24V" },
-                        { label: "Signal Sonore", val: "Conforme aux protocoles HSE miniers" }
-                    ],
-                    prodParam: "sirenes"
-                },
-                epi: {
-                    title: "EPI Spécialisés Artificiers & Équipes de Tir",
-                    badge: "Protection HSE",
-                    img: "assets/formation.jpg",
-                    desc: "Équipements de protection individuelle haute performance pour les artificiers, boutefeux et mécaniciens : vêtements antistatiques, casques à écran facial, chaussures de sécurité et protections auditives.",
-                    specs: [
-                        { label: "Propriété Antistatique", val: "Conforme EN 1149-5 (zéro étincelle)" },
-                        { label: "Protection Impact", val: "Casques EN 397 avec jugulaire de sécurité" },
-                        { label: "Auditif", val: "Casques antibruit haute atténuation (SNR 32 dB)" }
-                    ],
-                    prodParam: "epi"
-                }
-            };
-
-            // Gestion des Onglets Métiers
-            const tabBtns = document.querySelectorAll('.showcase-tab-btn');
-            const tabPanels = document.querySelectorAll('.showcase-panel');
-
-            tabBtns.forEach(function(btn) {
-                btn.addEventListener('click', function() {
-                    const targetId = this.getAttribute('data-target');
-                    tabBtns.forEach(function(b) {
-                        b.classList.remove('active');
-                        b.setAttribute('aria-selected', 'false');
-                    });
-                    tabPanels.forEach(function(p) {
-                        p.classList.remove('active');
-                    });
-
-                    this.classList.add('active');
-                    this.setAttribute('aria-selected', 'true');
-                    const activePanel = document.getElementById(targetId);
-                    if (activePanel) {
-                        activePanel.classList.add('active');
-                    }
-                });
-            });
-
-            // Gestion des Flèches du Slider Manuel (Contrôle à la main)
-            const arrowBtns = document.querySelectorAll('.slider-arrow-btn');
-            arrowBtns.forEach(function(arrow) {
-                arrow.addEventListener('click', function() {
-                    const trackId = this.getAttribute('data-track');
-                    const dir = this.getAttribute('data-dir');
-                    const track = document.getElementById(trackId);
-                    if (track) {
-                        const cardWidth = 320;
-                        const scrollAmount = dir === 'next' ? cardWidth : -cardWidth;
-                        track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-                    }
-                });
-            });
-
-            // Gestion du Modal Technique
-            const modalBackdrop = document.getElementById('productModalBackdrop');
-            const btnCloseModal = document.getElementById('closeProductModal');
-            const modalImg = document.getElementById('modalImg');
-            const modalBadge = document.getElementById('modalBadge');
-            const modalTitle = document.getElementById('modalTitle');
-            const modalDesc = document.getElementById('modalDesc');
-            const modalSpecsBody = document.getElementById('modalSpecsBody');
-            const modalQuoteLink = document.getElementById('modalQuoteLink');
-
-            function openProductModal(prodKey) {
-                const data = productData[prodKey];
-                if (!data) return;
-
-                modalImg.src = data.img;
-                modalImg.alt = data.title;
-                modalBadge.textContent = data.badge;
-                modalTitle.textContent = data.title;
-                modalDesc.textContent = data.desc;
-                modalQuoteLink.href = 'contact.html?prod=' + (data.prodParam || 'devis');
-
-                let specsHtml = '';
-                data.specs.forEach(function(item) {
-                    specsHtml += '<tr><td>' + item.label + '</td><td>' + item.val + '</td></tr>';
-                });
-                modalSpecsBody.innerHTML = specsHtml;
-
-                modalBackdrop.classList.add('active');
-                modalBackdrop.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-            }
-
-            function closeProductModal() {
-                modalBackdrop.classList.remove('active');
-                modalBackdrop.setAttribute('aria-hidden', 'true');
-                document.body.style.overflow = '';
-            }
-
-            document.querySelectorAll('.btn-open-product-modal').forEach(function(btn) {
-                btn.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    const prodKey = this.getAttribute('data-product');
-                    openProductModal(prodKey);
-                });
-            });
-
-            if (btnCloseModal) {
-                btnCloseModal.addEventListener('click', closeProductModal);
-            }
-
-            if (modalBackdrop) {
-                modalBackdrop.addEventListener('click', function(e) {
-                    if (e.target === modalBackdrop) {
-                        closeProductModal();
-                    }
-                });
-            }
-
-            document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape' && modalBackdrop.classList.contains('active')) {
-                    closeProductModal();
-                }
-            });
-        });
-    </script>
+    
 
     <!-- AOS Animation Library -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>

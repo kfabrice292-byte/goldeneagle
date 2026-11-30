@@ -318,4 +318,167 @@ ${message}
             }, 600);
         });
     }
+
+    
+    // ==========================================================================
+    // CARROUSEL COMPILÉ QUI SE DÉPLIE - PRODUITS & SPÉCIFICATIONS
+    // ==========================================================================
+    const prodTrack = document.getElementById('compiledCarouselTrack');
+    const prodPrevBtn = document.getElementById('compiledPrev');
+    const prodNextBtn = document.getElementById('compiledNext');
+    const prodFilterBtns = document.querySelectorAll('.compiled-filter-btn');
+    const prodCards = document.querySelectorAll('.compiled-product-card');
+    const prodToggleAllBtn = document.getElementById('btnToggleAllCards');
+
+    if (prodTrack && prodPrevBtn && prodNextBtn) {
+        const getStep = () => {
+            const first = prodTrack.querySelector('.compiled-product-card:not(.card-hidden)');
+            return first ? first.offsetWidth + 24 : 380;
+        };
+
+        prodNextBtn.addEventListener('click', function() {
+            prodTrack.scrollBy({ left: getStep(), behavior: 'smooth' });
+        });
+
+        prodPrevBtn.addEventListener('click', function() {
+            prodTrack.scrollBy({ left: -getStep(), behavior: 'smooth' });
+        });
+    }
+
+    if (prodFilterBtns.length > 0) {
+        prodFilterBtns.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                const filter = this.getAttribute('data-filter');
+                prodFilterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                prodCards.forEach(function(card) {
+                    const cat = card.getAttribute('data-category');
+                    if (filter === 'all' || cat === filter) {
+                        card.classList.remove('card-hidden');
+                    } else {
+                        card.classList.add('card-hidden');
+                    }
+                });
+
+                if (prodTrack) {
+                    prodTrack.scrollTo({ left: 0, behavior: 'smooth' });
+                }
+            });
+        });
+    }
+
+    function toggleCardState(card, shouldUnfold) {
+        const btn = card.querySelector('.btn-unfold-specs');
+        const drawer = card.querySelector('.compiled-specs-drawer');
+        const label = btn ? btn.querySelector('.unfold-label') : null;
+        if (!btn || !drawer) return;
+
+        const isFr = !window.location.pathname.includes('/en/');
+        const collapseText = isFr ? 'Réduire la fiche' : 'Collapse sheet';
+        const expandText = isFr ? 'Déplier les spécifications' : 'Expand specifications';
+
+        if (shouldUnfold) {
+            drawer.classList.add('unfolded');
+            btn.classList.add('active');
+            btn.setAttribute('aria-expanded', 'true');
+            if (label) label.textContent = collapseText;
+        } else {
+            drawer.classList.remove('unfolded');
+            btn.classList.remove('active');
+            btn.setAttribute('aria-expanded', 'false');
+            if (label) label.textContent = expandText;
+        }
+    }
+
+    document.querySelectorAll('.btn-unfold-specs').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const card = this.closest('.compiled-product-card');
+            if (!card) return;
+            const drawer = card.querySelector('.compiled-specs-drawer');
+            const isUnfolded = drawer && drawer.classList.contains('unfolded');
+            toggleCardState(card, !isUnfolded);
+        });
+    });
+
+    document.querySelectorAll('.btn-drawer-collapse').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const card = this.closest('.compiled-product-card');
+            if (card) toggleCardState(card, false);
+        });
+    });
+
+    if (prodToggleAllBtn) {
+        prodToggleAllBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const visible = Array.from(prodCards).filter(c => !c.classList.contains('card-hidden'));
+            const anyCollapsed = visible.some(c => {
+                const drawer = c.querySelector('.compiled-specs-drawer');
+                return drawer && !drawer.classList.contains('unfolded');
+            });
+
+            visible.forEach(c => toggleCardState(c, anyCollapsed));
+
+            const isFr = !window.location.pathname.includes('/en/');
+            const icon = prodToggleAllBtn.querySelector('i');
+            const span = prodToggleAllBtn.querySelector('span');
+
+            if (anyCollapsed) {
+                if (span) span.textContent = isFr ? 'Tout replier' : 'Collapse All';
+                if (icon) icon.className = 'fas fa-compress-alt';
+            } else {
+                if (span) span.textContent = isFr ? 'Tout déplier' : 'Expand All';
+                if (icon) icon.className = 'fas fa-expand-alt';
+            }
+        });
+    }
+
+    // Touch & Mouse Drag on compiled track
+    let isTrackDown = false;
+    let trackStartX, trackScrollLeft;
+    if (prodTrack) {
+        prodTrack.addEventListener('mousedown', (e) => {
+            if (e.target.closest('button') || e.target.closest('a') || e.target.closest('.compiled-specs-drawer')) return;
+            isTrackDown = true;
+            prodTrack.style.cursor = 'grabbing';
+            trackStartX = e.pageX - prodTrack.offsetLeft;
+            trackScrollLeft = prodTrack.scrollLeft;
+        });
+
+        prodTrack.addEventListener('mouseleave', () => {
+            isTrackDown = false;
+            prodTrack.style.cursor = '';
+        });
+
+        prodTrack.addEventListener('mouseup', () => {
+            isTrackDown = false;
+            prodTrack.style.cursor = '';
+        });
+
+        prodTrack.addEventListener('mousemove', (e) => {
+            if (!isTrackDown) return;
+            e.preventDefault();
+            const x = e.pageX - prodTrack.offsetLeft;
+            const walk = (x - trackStartX) * 1.5;
+            prodTrack.scrollLeft = trackScrollLeft - walk;
+        });
+    }
+
+    // Hash Deep Linking
+    const currentHash = window.location.hash;
+    if (currentHash) {
+        const targetEl = document.querySelector(currentHash);
+        if (targetEl) {
+            const parentCard = targetEl.closest('.compiled-product-card');
+            if (parentCard) {
+                toggleCardState(parentCard, true);
+                setTimeout(() => {
+                    parentCard.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
+                }, 300);
+            }
+        }
+    }
+
 });
