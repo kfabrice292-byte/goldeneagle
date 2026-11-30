@@ -72,35 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-// Realisations Interactive Category Filter
-document.addEventListener('DOMContentLoaded', function() {
-    const filterButtons = document.querySelectorAll('.realisations-filters .filter-btn');
-    const cards = document.querySelectorAll('.realisation-industrial-card');
 
-    if (filterButtons.length && cards.length) {
-        filterButtons.forEach(btn => {
-            btn.addEventListener('click', function() {
-                filterButtons.forEach(b => b.classList.remove('active'));
-                this.classList.add('active');
-
-                const filterValue = this.getAttribute('data-filter');
-
-                cards.forEach(card => {
-                    const cardCategory = card.getAttribute('data-category');
-                    if (filterValue === 'all' || cardCategory === filterValue) {
-                        card.style.display = 'flex';
-                        card.style.opacity = '0';
-                        setTimeout(() => {
-                            card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
-                            card.style.opacity = '1';
-                        }, 50);
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-            });
-        });
-    }
 });
 
 

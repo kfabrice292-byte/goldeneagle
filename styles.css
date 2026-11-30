@@ -3486,403 +3486,229 @@ html, body {
 
 
 
+
 /* ==========================================================================
-   PREMIUM INDUSTRIAL RÉALISATIONS & CLIENTS SHOWCASE (MAXAM / POSTS.DESIGN STYLE)
+   SECTION NOS RÉALISATIONS - DESIGN INSTITUTIONNEL SOBRE & AUTHENTIQUE
    ========================================================================== */
 
-.realisations-section {
-    padding: 90px 0 80px;
-    background: #0f172a;
-    color: #ffffff;
-    position: relative;
-    overflow: hidden;
+.realisations-institutional-section {
+    padding: 80px 0;
+    background-color: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
 }
 
-.realisations-section::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: 
-        radial-gradient(circle at 15% 20%, rgba(191, 161, 95, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 85% 80%, rgba(191, 161, 95, 0.05) 0%, transparent 40%),
-        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-    background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
-    pointer-events: none;
-}
-
-.realisations-header {
+.realisations-institutional-header {
     text-align: center;
     max-width: 820px;
-    margin: 0 auto 45px;
-    position: relative;
-    z-index: 2;
+    margin: 0 auto 50px;
 }
 
-.realisations-tag-gold {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(191, 161, 95, 0.12);
-    border: 1px solid rgba(191, 161, 95, 0.35);
-    color: #e5c985;
+.realisations-institutional-header .section-kicker {
+    display: inline-block;
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1.5px;
-    padding: 6px 16px;
-    border-radius: 30px;
-    margin-bottom: 18px;
+    color: #92722b;
+    margin-bottom: 10px;
 }
 
-.realisations-header h2 {
-    font-size: 2.4rem;
+.realisations-institutional-header h2 {
+    font-size: 2.2rem;
     font-weight: 800;
-    color: #ffffff;
-    margin-bottom: 16px;
+    color: #111827;
+    margin-bottom: 15px;
     letter-spacing: -0.5px;
-    line-height: 1.25;
 }
 
-.realisations-header p {
+.realisations-institutional-header p {
     font-size: 1.05rem;
     line-height: 1.7;
-    color: #94a3b8;
+    color: #4b5563;
+    margin-top: 15px;
 }
 
-/* Category Filter Tabs */
-.realisations-filters {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 45px;
-    position: relative;
-    z-index: 2;
-}
-
-.filter-btn {
-    background: rgba(30, 41, 59, 0.7);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    color: #cbd5e1;
-    padding: 9px 20px;
-    border-radius: 6px;
-    font-size: 0.88rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.25s ease;
-}
-
-.filter-btn:hover {
-    background: rgba(191, 161, 95, 0.2);
-    border-color: rgba(191, 161, 95, 0.5);
-    color: #ffffff;
-}
-
-.filter-btn.active {
-    background: #bfa15f;
-    border-color: #bfa15f;
-    color: #0f172a;
-    font-weight: 700;
-    box-shadow: 0 4px 15px rgba(191, 161, 95, 0.35);
-}
-
-/* Realisations Grid */
-.realisations-grid {
+/* Grille 2x2 des réalisations */
+.realisations-institutional-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 32px;
-    position: relative;
-    z-index: 2;
+    gap: 30px;
     margin-bottom: 60px;
 }
 
-@media (max-width: 991px) {
-    .realisations-grid {
+@media (max-width: 900px) {
+    .realisations-institutional-grid {
         grid-template-columns: 1fr;
     }
 }
 
-.realisation-industrial-card {
-    background: #1e293b;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 10px;
+.realisation-project-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-    transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.realisation-industrial-card:hover {
-    transform: translateY(-6px);
-    border-color: rgba(191, 161, 95, 0.5);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(191, 161, 95, 0.15);
+.realisation-project-card:hover {
+    transform: translateY(-4px);
+    border-color: #bfa15f;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
-.realisation-card-media {
+.realisation-project-img {
     position: relative;
-    height: 250px;
+    height: 240px;
     overflow: hidden;
-    background: #090d16;
+    background-color: #0f172a;
 }
 
-.realisation-card-media img {
+.realisation-project-img img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.6s ease;
+    transition: transform 0.4s ease;
 }
 
-.realisation-industrial-card:hover .realisation-card-media img {
-    transform: scale(1.08);
+.realisation-project-card:hover .realisation-project-img img {
+    transform: scale(1.03);
 }
 
-.realisation-category-badge {
+.realisation-tag-badge {
     position: absolute;
     top: 14px;
     left: 14px;
-    background: rgba(15, 23, 42, 0.9);
-    border: 1px solid rgba(191, 161, 95, 0.4);
+    background: rgba(17, 24, 39, 0.88);
     color: #e5c985;
     font-size: 0.72rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 0.8px;
     padding: 5px 12px;
-    border-radius: 4px;
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    border-radius: 3px;
+    border-left: 3px solid #bfa15f;
 }
 
-.realisation-location-badge {
-    position: absolute;
-    bottom: 14px;
-    right: 14px;
-    background: rgba(15, 23, 42, 0.85);
-    color: #e2e8f0;
-    font-size: 0.75rem;
-    font-weight: 500;
-    padding: 4px 10px;
-    border-radius: 4px;
-    -webkit-backdrop-filter: blur(4px);
-    backdrop-filter: blur(4px);
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-}
-
-.realisation-location-badge i {
-    color: #bfa15f;
-}
-
-.realisation-card-body {
-    padding: 26px;
+.realisation-project-body {
+    padding: 24px 26px;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
 }
 
-.realisation-meta-specs {
+.realisation-project-meta {
     display: flex;
     align-items: center;
-    gap: 16px;
-    font-size: 0.8rem;
-    color: #94a3b8;
+    gap: 12px;
+    font-size: 0.82rem;
+    color: #6b7280;
     margin-bottom: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    font-weight: 500;
 }
 
-.realisation-meta-specs span {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-}
-
-.realisation-meta-specs i {
+.realisation-project-meta i {
     color: #bfa15f;
 }
 
-.realisation-card-body h3 {
+.realisation-project-body h3 {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #ffffff;
-    margin: 0 0 14px;
+    color: #111827;
+    margin: 0 0 12px;
     line-height: 1.4;
 }
 
-.realisation-card-body p {
-    font-size: 0.92rem;
+.realisation-project-desc {
+    font-size: 0.94rem;
     line-height: 1.65;
-    color: #cbd5e1;
-    margin-bottom: 20px;
+    color: #4b5563;
+    margin-bottom: 18px;
     flex-grow: 1;
 }
 
-/* KPI Highlights Block */
-.realisation-kpi-block {
-    background: rgba(15, 23, 42, 0.6);
-    border: 1px solid rgba(191, 161, 95, 0.25);
+.realisation-project-highlight {
+    background: #faf8f5;
     border-left: 3px solid #bfa15f;
-    border-radius: 0 6px 6px 0;
-    padding: 14px 16px;
+    padding: 12px 16px;
+    border-radius: 0 4px 4px 0;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: #1f2937;
     margin-top: auto;
 }
 
-.realisation-kpi-title {
-    font-size: 0.74rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    color: #e5c985;
-    margin-bottom: 8px;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-}
-
-.realisation-kpi-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-}
-
-.kpi-item {
-    display: flex;
-    flex-direction: column;
-}
-
-.kpi-value {
-    font-size: 1.15rem;
-    font-weight: 800;
-    color: #ffffff;
-    line-height: 1.1;
-}
-
-.kpi-label {
-    font-size: 0.72rem;
-    color: #94a3b8;
-    line-height: 1.3;
-    margin-top: 2px;
-}
-
-/* Clients & References Trust Wall */
-.clients-trust-block {
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    padding-top: 55px;
-    margin-top: 30px;
-    text-align: center;
-    position: relative;
-    z-index: 2;
-}
-
-.clients-trust-header h3 {
-    font-size: 1.35rem;
+.realisation-project-highlight strong {
+    color: #92722b;
     font-weight: 700;
-    color: #ffffff;
-    margin-bottom: 8px;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
 }
 
-.clients-trust-header p {
-    font-size: 0.92rem;
-    color: #94a3b8;
-    margin-bottom: 30px;
-}
-
-.clients-logos-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 45px;
-}
-
-.client-logo-card {
-    background: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 8px;
-    padding: 10px 18px;
-    height: 70px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-}
-
-.client-logo-card:hover {
-    transform: translateY(-4px);
-    border-color: #bfa15f;
-    box-shadow: 0 8px 20px rgba(191, 161, 95, 0.25);
-}
-
-.client-logo-card img {
-    max-height: 48px;
-    max-width: 120px;
-    object-fit: contain;
-    filter: grayscale(80%);
-    opacity: 0.85;
-    transition: all 0.3s ease;
-}
-
-.client-logo-card:hover img {
-    filter: grayscale(0%);
-    opacity: 1;
-}
-
-.realisations-bottom-cta {
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    gap: 16px;
-    flex-wrap: wrap;
+/* Ruban Partenaires / Clients */
+.institutional-clients-block {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 45px;
     margin-top: 20px;
+    text-align: center;
 }
 
-.realisations-bottom-cta .btn-gold-solid {
-    background: #bfa15f;
-    color: #0f172a;
+.institutional-clients-block h3 {
+    font-size: 1.3rem;
     font-weight: 700;
-    padding: 12px 26px;
-    border-radius: 4px;
-    transition: all 0.3s ease;
-    text-decoration: none;
-    display: inline-flex;
+    color: #111827;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.institutional-clients-block p {
+    font-size: 0.92rem;
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+.institutional-logos-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: 16px;
+    margin-bottom: 40px;
 }
 
-.realisations-bottom-cta .btn-gold-solid:hover {
-    background: #d4af37;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(191, 161, 95, 0.4);
-}
-
-.realisations-bottom-cta .btn-outline-gold {
-    background: transparent;
-    border: 1px solid #bfa15f;
-    color: #e5c985;
-    font-weight: 600;
-    padding: 12px 26px;
-    border-radius: 4px;
-    transition: all 0.3s ease;
-    text-decoration: none;
-    display: inline-flex;
+.institutional-logo-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    height: 64px;
+    display: flex;
     align-items: center;
-    gap: 8px;
+    justify-content: center;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.realisations-bottom-cta .btn-outline-gold:hover {
-    background: rgba(191, 161, 95, 0.15);
-    border-color: #e5c985;
-    color: #ffffff;
-    transform: translateY(-2px);
+.institutional-logo-card:hover {
+    border-color: #bfa15f;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
+
+.institutional-logo-card img {
+    max-height: 44px;
+    max-width: 110px;
+    object-fit: contain;
+}
+
+.realisations-institutional-actions {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
 
 /* Quote Request Highlight */
 .highlight-quote {

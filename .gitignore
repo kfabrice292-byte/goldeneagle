@@ -25,3 +25,5 @@ revert_*.py
 run_*.py
 search_*.py
 audit_*.py
+verify_10_points.py
+humanize_*.py
