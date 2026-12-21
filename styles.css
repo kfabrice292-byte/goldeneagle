@@ -3563,27 +3563,27 @@ html, body {
 
 /* Carte Agapeo-style */
 .realisation-project-card {
-    background: #ffffff;
-    border-radius: 2px !important;
+    background: transparent;
+    border-radius: 0 !important;
     padding: 0;
-    border: 1px solid #e2e8f0 !important;
+    border: none !important;
     box-shadow: none !important;
     display: flex;
     flex-direction: column;
-    overflow: hidden;
-    transition: border-color 0.25s ease !important;
+    overflow: visible;
+    transition: none !important;
 }
 
 .realisation-project-card:hover {
     transform: none !important;
-    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06) !important;
-    border-color: #bfa15f !important;
+    box-shadow: none !important;
+    border: none !important;
 }
 
-/* Photographie plein cadre sans arrondi artificiel */
+/* Photographie plein cadre sans contour ni ombre */
 .realisation-project-img {
     position: relative;
-    height: 260px;
+    height: 270px;
     border-radius: 0;
     overflow: hidden;
     background-color: #0f172a;
@@ -3601,7 +3601,7 @@ html, body {
     transform: none !important;
 }
 
-/* Étiquette éditoriale ancrée (sans badge flottant ni halo) */
+/* Étiquette éditoriale sobre sans filet décoratif */
 .realisation-glass-badge {
     position: absolute;
     bottom: 0;
@@ -3619,7 +3619,6 @@ html, body {
     padding: 7px 14px;
     border-radius: 0;
     border: none;
-    border-top: 2px solid #bfa15f;
     box-shadow: none;
 }
 
@@ -3627,9 +3626,9 @@ html, body {
     display: none;
 }
 
-/* Corps éditorial structuré */
+/* Corps éditorial libre (sans contour de carte) */
 .realisation-project-body {
-    padding: 24px 24px 26px;
+    padding: 20px 0 8px;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
@@ -3659,54 +3658,61 @@ html, body {
 }
 
 .realisation-project-body h3 {
-    font-size: 1.22rem;
+    font-size: 1.25rem;
     font-weight: 700;
     color: #0f172a;
-    margin: 4px 0 12px;
+    margin: 4px 0 10px;
     line-height: 1.35;
 }
 
 .realisation-project-desc {
-    font-size: 0.93rem;
+    font-size: 0.94rem;
     line-height: 1.65;
     color: #334155;
-    margin-bottom: 18px;
+    margin-bottom: 14px;
     flex-grow: 1;
 }
 
-/* Mots-clés techniques sobres */
+/* Points clés en ligne typographique simple (sans faux boutons) */
 .realisation-pills-row {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 6px;
-    margin-bottom: 18px;
+    margin-bottom: 14px;
 }
 
 .realisation-pill {
-    background: #f8fafc;
-    border: 1px solid #cbd5e1;
-    color: #334155;
-    font-size: 0.75rem;
+    background: transparent;
+    border: none;
+    color: #475569;
+    font-size: 0.82rem;
     font-weight: 600;
-    padding: 3px 9px;
-    border-radius: 2px;
-    letter-spacing: 0.2px;
+    padding: 0;
+    border-radius: 0;
+    letter-spacing: 0;
+}
+
+.realisation-pill:not(:last-child)::after {
+    content: "·";
+    margin-left: 6px;
+    color: #94a3b8;
+    font-weight: 700;
 }
 
 .realisation-project-card:hover .realisation-pill {
-    border-color: #94a3b8;
-    background: #f8fafc;
+    border: none;
+    background: transparent;
 }
 
-/* Note technique sobre (sans carte imbriquée) */
+/* Note technique alignée à gauche sans barre verticale décorative */
 .realisation-project-highlight {
     background: transparent;
     border-radius: 0;
     border: none;
-    border-left: 2px solid #bfa15f;
-    padding: 2px 0 2px 14px;
-    font-size: 0.86rem;
-    line-height: 1.55;
+    padding: 0;
+    font-size: 0.88rem;
+    line-height: 1.6;
     color: #1e293b;
     margin-top: auto;
 }
