@@ -16,6 +16,14 @@ document.addEventListener("DOMContentLoaded", () => {
                 navMenu.classList.remove("active");
             });
         });
+
+        // Close menu on Escape key
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && navMenu.classList.contains("active")) {
+                navSwitch.classList.remove("active");
+                navMenu.classList.remove("active");
+            }
+        });
     }
 
     // Map Filtering Logic
@@ -69,13 +77,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 });
-
-
-
-
-});
-
-
 
 // --- FORMULAIRE DE CONTACT & GESTION DEVIS MULTI-CANAL ---
 document.addEventListener('DOMContentLoaded', function() {
